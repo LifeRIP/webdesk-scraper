@@ -48,6 +48,7 @@ Los resultados se guardan en `scraped_data/` con timestamp, por ejemplo:
 
 - `scraped_data/tasks_YYYYMMDD_HHMMSS.json`
 - `scraped_data/tasks_YYYYMMDD_HHMMSS.csv`
+- `scraped_data/tasks_YYYYMMDD_HHMMSS.pdf` (incluye imágenes adjuntas cuando son descargables)
 
 ## Uso desde código
 
@@ -62,6 +63,7 @@ scraper = WebdeskHTTPScraper()
 scraper.setup_session(creds['cookies'], creds['csrf_token'])
 scraper.scrape_all(limit=None, only_my_tasks=True)
 scraper.save_results(format='json')
+scraper.save_results(format='pdf')
 scraper.generate_report()
 ```
 

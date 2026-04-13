@@ -104,9 +104,10 @@ def main():
     print("\nFormatos disponibles:")
     print("  1. JSON (recomendado)")
     print("  2. CSV")
-    print("  3. Ambos")
+    print("  3. PDF (incluye imágenes adjuntas)")
+    print("  4. JSON + CSV + PDF")
     
-    formato = input("Selecciona formato (1-3, defecto=1): ").strip() or "1"
+    formato = input("Selecciona formato (1-4, defecto=1): ").strip() or "1"
     
     try:
         if formato == "1":
@@ -114,8 +115,11 @@ def main():
         elif formato == "2":
             scraper.save_results(format='csv')
         elif formato == "3":
+            scraper.save_results(format='pdf')
+        elif formato == "4":
             scraper.save_results(format='json')
             scraper.save_results(format='csv')
+            scraper.save_results(format='pdf')
         else:
             print("⚠️  Opción no válida, guardando en JSON...")
             scraper.save_results(format='json')

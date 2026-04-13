@@ -42,7 +42,8 @@ def check_dependencies():
         'requests': 'Peticiones HTTP',
         'bs4': 'BeautifulSoup - Parsing HTML',
         'selenium': 'Selenium WebDriver',
-        'webdriver_manager': 'Gestor de ChromeDriver'
+        'webdriver_manager': 'Gestor de ChromeDriver',
+        'reportlab': 'Generación de PDF',
     }
     
     missing = []
