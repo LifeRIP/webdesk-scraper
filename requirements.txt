@@ -1,0 +1,13 @@
+# Dependencias del proyecto Webdesk Scraper
+
+# Core
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Automatización de navegador
+selenium>=4.16.0
+webdriver-manager>=4.0.1
+
+# Utilidades
+python-dateutil>=2.8.2

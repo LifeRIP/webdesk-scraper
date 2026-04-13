@@ -1,3 +1,10 @@
 __pycache__/
 scraped_data/
+attachments/
 .env
+
+# Credenciales
+webdesk_credentials.json
+*.credentials.json
+.venv/
+*.pyc
